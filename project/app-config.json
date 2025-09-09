@@ -1,0 +1,25 @@
+{
+  "name": "Smart Find & Replace",
+  "description": "Context-aware find and replace tool with brand compliance",
+  "version": "1.0.0",
+  "target": ["entry", "asset"],
+  "permissions": ["read", "write"],
+  "ui_location": {
+    "locations": [
+      {
+        "type": "cs.cm.stack.sidebar",
+        "meta": [
+          {
+            "uid": "smart-find-replace",
+            "name": "Smart Find & Replace",
+            "path": "/",
+            "signed": false
+          }
+        ]
+      }
+    ]
+  },
+  "webhook": {
+    "enabled": false
+  }
+}
